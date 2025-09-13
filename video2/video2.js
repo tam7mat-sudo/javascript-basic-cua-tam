@@ -1,2 +1,2 @@
 console.log("Hello World From JavaScript")
-console.log("ThanhTam Dep Troai xai iphone 12pro")
+console.log("Khong biet khi nao moi co iphone 12pro day")
